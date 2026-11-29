@@ -148,7 +148,7 @@ from GatorPrism import GatorPrism
 
 model = GatorPrism(
     modality_dims={"RNA": 30, "ATAC": 30},
-    n_prototypes=10,
+    n_prototypes=5,
     hidden_dim=64,
     heads=4,
     encoder_layers=3,
