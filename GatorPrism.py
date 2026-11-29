@@ -343,8 +343,8 @@ class LossWeights:
     consensus: float = 0.3
     neighborhood: float = 0.2
     cross_modal: float = 0.5
-    spatial: float = 0.05
-    balance: float = 0.01
+    spatial: float = 0.1
+    balance: float = 0.1
 
     def __post_init__(self) -> None:
         if any(value < 0 for value in self.__dict__.values()):

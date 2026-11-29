@@ -50,7 +50,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--n-prototypes",
         type=int,
-        default=10,
+        default=5,
         help="Number R of trainable routing prototypes (independent of K).",
     )
     parser.add_argument(
@@ -84,8 +84,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--lambda-consensus", type=float, default=0.3)
     parser.add_argument("--lambda-neighborhood", type=float, default=0.2)
     parser.add_argument("--lambda-cross-modal", type=float, default=0.5)
-    parser.add_argument("--lambda-spatial", type=float, default=0.05)
-    parser.add_argument("--lambda-balance", type=float, default=0.01)
+    parser.add_argument("--lambda-spatial", type=float, default=0.1)
+    parser.add_argument("--lambda-balance", type=float, default=0.1)
 
     parser.add_argument("--epochs", type=int, default=400)
     parser.add_argument("--learning-rate", type=float, default=1e-3)
